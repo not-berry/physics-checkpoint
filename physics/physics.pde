@@ -48,8 +48,8 @@ void setup() {
   makeBucket();
   
   myButtons = new Button[2];
-  myButtons[0] = new Button(white,black, white, 150,100, 200,100, 10, 5, "GRAV", 75, false, "plus.jpg");
-  myButtons[1] = new Button(white,black, white, width-150,100, 200,100, 10, 5, "+/-", 75, false, "plus.jpg");
+  myButtons[0] = new Button(white,black, white, 120,height-80, 200,100, 10, 5, "GRAV", 75, false, "plus.jpg");
+  myButtons[1] = new Button(white,black, white, width-120,height-80, 200,100, 10, 5, "+/-", 75, false, "plus.jpg");
 }
 
 //===========================================================================================
@@ -151,9 +151,9 @@ void draw() {
   
   cloudX++;
   c(white,white, 10, 100);
-  circle(cloudX, 600, 100);
-  circle(cloudX-40, 630, 60);
-  circle(cloudX+40, 630, 60);
+  circle(cloudX, 300, 100);
+  circle(cloudX-40, 330, 60);
+  circle(cloudX+40, 330, 60);
   if(cloudX >= width+100) cloudX = -100;
   
   click();
@@ -231,7 +231,7 @@ void makeBox() {
   //set physical properties
   box.setDensity(0.2);
   box.setFriction(1);
-  box.setRestitution(0.25);
+  box.setRestitution(1.3);
   world.add(box);
 }
 
